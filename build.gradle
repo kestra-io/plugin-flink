@@ -52,7 +52,11 @@ dependencies {
     compileOnly group: "io.kestra", name: "script", version: kestraVersion
 
     // Apache Flink
-    implementation "org.apache.flink:flink-clients:2.3.1"
+    implementation("org.apache.flink:flink-clients:2.3.1") {
+        // Cluster-side RPC and ZooKeeper HA, never loaded by the REST client.
+        exclude group: "org.apache.flink", module: "flink-rpc-akka-loader"
+        exclude group: "org.apache.flink", module: "flink-shaded-zookeeper-3"
+    }
 }
 
 configurations.all {
