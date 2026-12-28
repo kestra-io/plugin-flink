@@ -52,7 +52,7 @@ dependencies {
     compileOnly group: "io.kestra", name: "script", version: kestraVersion
 
     // Apache Flink
-    implementation "org.apache.flink:flink-clients:2.3.1"
+    implementation "org.apache.flink:flink-clients:2.4.0"
 }
 
 configurations.all {
@@ -146,7 +146,7 @@ dependencies {
     testImplementation "org.hamcrest:hamcrest"
     testImplementation "org.hamcrest:hamcrest-library"
     testImplementation "org.mockito:mockito-core"
-    testImplementation "org.wiremock:wiremock-standalone:3.13.2"
+    testImplementation "org.wiremock:wiremock-standalone:3.13.3"
 }
 
 /**********************************************************************************************************************\
