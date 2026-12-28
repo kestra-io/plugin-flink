@@ -52,7 +52,7 @@ dependencies {
     compileOnly group: "io.kestra", name: "script", version: kestraVersion
 
     // Apache Flink
-    implementation("org.apache.flink:flink-clients:2.3.1") {
+    implementation("org.apache.flink:flink-clients:2.4.0") {
         // Cluster-side RPC and ZooKeeper HA, never loaded by the REST client.
         exclude group: "org.apache.flink", module: "flink-rpc-akka-loader"
         exclude group: "org.apache.flink", module: "flink-shaded-zookeeper-3"
@@ -150,7 +150,7 @@ dependencies {
     testImplementation "org.hamcrest:hamcrest"
     testImplementation "org.hamcrest:hamcrest-library"
     testImplementation "org.mockito:mockito-core"
-    testImplementation "org.wiremock:wiremock-standalone:3.13.2"
+    testImplementation "org.wiremock:wiremock-standalone:3.13.3"
 }
 
 /**********************************************************************************************************************\
